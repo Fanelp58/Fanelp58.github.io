@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Létondé Précieux Fanès HOUEHA — AI for Science & Statistician-Economist</title>
+  <meta name="description" content="Portfolio of Létondé Précieux Fanès HOUEHA, Statistician-Economist Engineer (ISE) and MSc AI for Science candidate at AIMS South Africa." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .bg-grid {
+      background-size: 36px 36px;
+      background-image: radial-gradient(circle, rgba(37, 99, 235, 0.12) 1px, transparent 1px);
+    }
+    .dark .bg-grid {
+      background-image: radial-gradient(circle, rgba(96, 165, 250, 0.12) 1px, transparent 1px);
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-300">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/70 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="font-display font-bold text-lg tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center text-sm font-mono">FH</span>
+        <span>Fanès HOUEHA</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400 transition">About</a>
+        <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Experience & Education</a>
+        <a href="#research" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Research & Projects</a>
+        <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Skills</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-brand-600 text-white hover:bg-brand-700 transition shadow-sm">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- Dark Mode Toggle -->
+        <button id="theme-toggle" aria-label="Toggle dark mode" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg id="moon-icon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2 text-sm font-medium">
+      <a href="#about" class="block py-2 text-slate-700 dark:text-slate-200 hover:text-brand-600">About</a>
+      <a href="#experience" class="block py-2 text-slate-700 dark:text-slate-200 hover:text-brand-600">Experience & Education</a>
+      <a href="#research" class="block py-2 text-slate-700 dark:text-slate-200 hover:text-brand-600">Research & Projects</a>
+      <a href="#skills" class="block py-2 text-slate-700 dark:text-slate-200 hover:text-brand-600">Skills</a>
+      <a href="#contact" class="block py-2 text-brand-600 dark:text-brand-400 font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-grid overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-50 dark:bg-brand-900/30 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 text-xs font-mono font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            MSc AI for Science @ AIMS South Africa • Cape Town
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+            Létondé Précieux <span class="text-brand-600 dark:text-brand-400">Fanès HOUEHA</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+            Statistician-Economist Engineer (ISE) &amp; AI Researcher bridging <strong class="text-slate-900 dark:text-white font-semibold">Machine Learning</strong>, <strong class="text-slate-900 dark:text-white font-semibold">Causal Inference</strong>, and <strong class="text-slate-900 dark:text-white font-semibold">Evidence-Based Public Policy</strong>.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#research" class="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-md shadow-brand-600/20 transition inline-flex items-center gap-2">
+              Explore Research &amp; Projects
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#contact" class="px-6 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-brand-500 text-slate-800 dark:text-slate-100 font-semibold text-sm transition">
+              Get in Touch
+            </a>
+            <a href="https://github.com/Fanelp58" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-slate-900 dark:hover:border-white text-slate-700 dark:text-slate-200 text-sm font-medium transition inline-flex items-center gap-2">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/fan%C3%A8s-houeha-a4201b310" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-brand-600 text-slate-700 dark:text-slate-200 text-sm font-medium transition inline-flex items-center gap-2">
+              <svg class="w-4 h-4 text-[#0A66C2]" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Highlight Card -->
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-xl shadow-slate-200/50 dark:shadow-none space-y-5">
+            <div class="flex items-center gap-4">
+              <!-- Replace the div below with an <img> tag pointing to your photo -->
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-600 to-indigo-700 text-white font-display font-bold text-2xl flex items-center justify-center shadow-inner">
+                FH
+              </div>
+              <div>
+                <h2 class="font-display font-bold text-slate-900 dark:text-white">Quick Snapshot</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Cape Town, South Africa / Benin</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                <p class="font-mono text-xl font-bold text-brand-600 dark:text-brand-400">-35.2%</p>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Logistics Cost Cut (PAC ML Pipeline)</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                <p class="font-mono text-xl font-bold text-brand-600 dark:text-brand-400">IEEE</p>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">ACDSA '27 Accepted First Author</p>
+              </div>
+            </div>
+
+            <div class="text-xs text-slate-600 dark:text-slate-400 space-y-2 pt-1 border-t border-slate-100 dark:border-slate-800">
+              <div class="flex justify-between">
+                <span>Current Program</span>
+                <span class="font-medium text-slate-900 dark:text-slate-200">AIMS AI for Science</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Engineering Degree</span>
+                <span class="font-medium text-slate-900 dark:text-slate-200">ISE — ENEAM (RESA)</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Languages</span>
+                <span class="font-medium text-slate-900 dark:text-slate-200">French, English</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+      <div class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-widest text-brand-600 dark:text-brand-400 font-semibold">About Me</p>
+        <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white mt-2">Turning Quantitative Rigor into Real-World Impact</h2>
+        <div class="mt-6 space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed text-base">
+          <p>
+            I am a <strong>Statistician-Economist Engineer (ISE)</strong> trained within the selective African Statistical Schools Network (RESA) at ENEAM (University of Abomey-Calavi, Benin), currently pursuing the <strong>MSc in Mathematical Sciences — AI for Science</strong> at the <strong>African Institute for Mathematical Sciences (AIMS South Africa)</strong> in Cape Town, a program supported by Google DeepMind.
+          </p>
+          <p>
+            With a multidisciplinary foundation combining <strong>Project Management</strong>, <strong>Econometrics</strong>, and <strong>Machine Learning</strong>, I build data pipelines and predictive models that solve high-stakes infrastructural and economic problems. My long-term ambition is to advance <strong>evidence-based policymaking and impact evaluation</strong> across developing economies using modern AI and quantitative social science.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Section -->
+  <section id="experience" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+      <div class="mb-12">
+        <p class="font-mono text-xs uppercase tracking-widest text-brand-600 dark:text-brand-400 font-semibold">Background</p>
+        <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white mt-2">Education &amp; Experience</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Education Column -->
+        <div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-600"></span>
+            Academic Education
+          </h3>
+          <div class="space-y-6 border-l-2 border-slate-200 dark:border-slate-800 pl-6">
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-brand-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+              <span class="font-mono text-xs text-brand-600 dark:text-brand-400 font-medium">2026 – 2027</span>
+              <h4 class="font-display font-bold text-slate-900 dark:text-white text-base mt-1">MSc in Mathematical Sciences — AI for Science</h4>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">AIMS South Africa (UCT / Stellenbosch / UWC) • Cape Town</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                Intensive postgraduate research program supported by Google DeepMind. Advanced training in Artificial Intelligence, Deep Learning, Computer Vision, Scientific Computing, and Mathematical Modeling.
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+              <span class="font-mono text-xs text-slate-500 dark:text-slate-400 font-medium">2023 – 2026</span>
+              <h4 class="font-display font-bold text-slate-900 dark:text-white text-base mt-1">Statistician-Economist Engineer (ISE) — Data Science &amp; Marketing</h4>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">ENEAM, University of Abomey-Calavi (RESA Network) • Benin</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                Highly selective 3-year engineering degree in probability theory, inferential statistics, econometrics, time series, dynamic optimization, Machine Learning, and Big Data.
+                <br /><em class="text-slate-500 dark:text-slate-400">Thesis: Predictive Modeling of Vessel Turnaround Time at the Autonomous Port of Cotonou.</em>
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+              <span class="font-mono text-xs text-slate-500 dark:text-slate-400 font-medium">Undergraduate</span>
+              <h4 class="font-display font-bold text-slate-900 dark:text-white text-base mt-1">Bachelor's Degree in Project Management</h4>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Benin</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                Specialized in strategic planning, project lifecycle management, and Monitoring &amp; Evaluation (M&amp;E).
+                <br /><em class="text-slate-500 dark:text-slate-400">Thesis: Influence of Digitalization on the M&amp;E Process of Projects at the Ministry of Development (MDC).</em>
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Experience Column -->
+        <div>
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            Professional &amp; Leadership Experience
+          </h3>
+          <div class="space-y-6 border-l-2 border-slate-200 dark:border-slate-800 pl-6">
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-emerald-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+              <span class="font-mono text-xs text-emerald-600 dark:text-emerald-400 font-medium">Mar 2026 – Jun 2026</span>
+              <h4 class="font-display font-bold text-slate-900 dark:text-white text-base mt-1">Data Science &amp; Statistician-Economist Intern</h4>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Autonomous Port of Cotonou (PAC) — DAICF / PMO &amp; Reporting Unit</p>
+              <ul class="text-sm text-slate-600 dark:text-slate-300 mt-2 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li>Replaced biased, declarative shipowner turnaround estimates with an automated Machine Learning pipeline (Random Forest, XGBoost).</li>
+                <li>Engineered multi-source features combining weather conditions, spatial port congestion, and vessel registries.</li>
+                <li>Achieved a projected <strong>35.2% reduction in expected logistical costs</strong> through improved berth operation scheduling.</li>
+              </ul>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+              <span class="font-mono text-xs text-slate-500 dark:text-slate-400 font-medium">Apr 2025 – Nov 2025</span>
+              <h4 class="font-display font-bold text-slate-900 dark:text-white text-base mt-1">Project Coordination &amp; Data Analyst — ICPM Challenge 2025</h4>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Team GeekStat (with Team GMC &amp; SEA Consulting) • Cotonou</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                Coordinated field data collection, team workflows, and statistical analysis for an international project management competition focused on <em>Strategic Planning at the Heart of the Enterprise</em>.
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
+              <span class="font-mono text-xs text-slate-500 dark:text-slate-400 font-medium">Ongoing</span>
+              <h4 class="font-display font-bold text-slate-900 dark:text-white text-base mt-1">African AI Community Contributor</h4>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-400">IndabaX Benin &amp; AIMS South Africa</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                Actively engaged in knowledge-sharing, applied AI workshops, and advancing the African machine learning and data science research ecosystem.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Projects Section -->
+  <section id="research" class="py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-brand-600 dark:text-brand-400 font-semibold">Portfolio</p>
+          <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white mt-2">Research &amp; Featured Projects</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-medium self-start">
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm transition">All</button>
+          <button data-filter="ml" class="filter-btn px-3.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition">AI &amp; ML</button>
+          <button data-filter="policy" class="filter-btn px-3.5 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition">Econometrics &amp; Policy</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6" id="projects-grid">
+
+        <!-- Project 1: IEEE Paper -->
+        <article data-category="ml" class="project-card group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-brand-500/60 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-300 font-mono text-xs font-semibold">IEEE Conference Paper • ACDSA '27</span>
+              <span class="text-xs font-mono text-slate-500">2026–2027</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">
+              Machine Learning Prediction of Vessel Turnaround Time at the Autonomous Port of Cotonou
+            </h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">
+              <strong>L. P. F. Houeha</strong>, M. Comlan — Accepted for IEEE Xplore Proceedings (Rio de Janeiro, Feb 2027)
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+              Designed a congestion-aware machine learning framework on real maritime operational data with strict temporal train/test separation and asymmetric error-cost optimization, significantly outperforming shipowner declarations.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-200/70 dark:border-slate-800">
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">XGBoost</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Random Forest</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Maritime Logistics</span>
+          </div>
+        </article>
+
+        <!-- Project 2: Causal Impact -->
+        <article data-category="policy" class="project-card group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-brand-500/60 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-semibold">Causal Inference</span>
+              <span class="text-xs font-mono text-slate-500">Econometrics</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">
+              Causal Impact of Grid Electrification on Entrepreneurship in Benin
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+              Engineered end-to-end statistical and econometric pipelines in <strong>R</strong> to isolate and quantify the causal effect of electricity grid expansion on micro-enterprise creation and entrepreneurial outcomes in Benin.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-200/70 dark:border-slate-800">
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">R</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Impact Evaluation</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Econometrics</span>
+          </div>
+        </article>
+
+        <!-- Project 3: Vision Transformers -->
+        <article data-category="ml" class="project-card group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-brand-500/60 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 font-mono text-xs font-semibold">Deep Learning • AIMS</span>
+              <span class="text-xs font-mono text-slate-500">2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">
+              Robustness of Vision Transformers (ViT) vs. Human Perception
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+              Experimental research lab at AIMS South Africa investigating how Vision Transformers respond to visual degradations (Gaussian blur and spatial patch scrambling) compared to human recognition benchmarks.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-200/70 dark:border-slate-800">
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">PyTorch</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Computer Vision</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Vision Transformers</span>
+          </div>
+        </article>
+
+        <!-- Project 4: Digital Public Infrastructure -->
+        <article data-category="policy" class="project-card group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 hover:border-brand-500/60 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 font-mono text-xs font-semibold">Public Policy &amp; DPI</span>
+              <span class="text-xs font-mono text-slate-500">West Africa</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">
+              Digital Public Infrastructure &amp; Interoperable Payment Systems
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
+              Analytical evaluation of interoperable payment infrastructures (BCEAO framework) and digitalized public project M&amp;E systems (MDC Benin), demonstrating how reliable digital data eliminates administrative bottlenecks.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-200/70 dark:border-slate-800">
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Public Policy</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">M&amp;E Systems</span>
+            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono">Digital Economy</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="https://github.com/Fanelp58" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-600 dark:text-brand-400 hover:underline">
+          View more code and notebooks on GitHub
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 fade-up">
+      <div class="mb-12">
+        <p class="font-mono text-xs uppercase tracking-widest text-brand-600 dark:text-brand-400 font-semibold">Capabilities</p>
+        <h2 class="font-display text-3xl font-bold text-slate-900 dark:text-white mt-2">Technical &amp; Analytical Stack</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+          <h3 class="font-display font-bold text-slate-900 dark:text-white mb-4">AI &amp; Machine Learning</h3>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li>PyTorch &amp; TensorFlow</li>
+            <li>Scikit-learn, XGBoost, LightGBM</li>
+            <li>Computer Vision (CNNs, ViTs)</li>
+            <li>NLP &amp; LLM Research Workflows</li>
+            <li>Model Explainability (SHAP)</li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+          <h3 class="font-display font-bold text-slate-900 dark:text-white mb-4">Statistics &amp; Econometrics</h3>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li>Causal Inference &amp; Impact Eval.</li>
+            <li>Time Series &amp; Panel Econometrics</li>
+            <li>Survey Sampling &amp; Design</li>
+            <li>Stochastic Processes</li>
+            <li>Dynamic Optimization</li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+          <h3 class="font-display font-bold text-slate-900 dark:text-white mb-4">Programming &amp; Data Tools</h3>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li>Python, R, SQL, VBA, LaTeX</li>
+            <li>Pandas, NumPy, Geopandas (GIS)</li>
+            <li>Streamlit, Plotly, Seaborn</li>
+            <li>Stata &amp; SPSS</li>
+            <li>CSPro, ODK, Survey Solutions</li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+          <h3 class="font-display font-bold text-slate-900 dark:text-white mb-4">Management &amp; Languages</h3>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <li>Monitoring &amp; Evaluation (M&amp;E)</li>
+            <li>PMO &amp; Strategic Planning</li>
+            <li>Scientific Writing (IEEE / LaTeX)</li>
+            <li><strong>French:</strong> Native</li>
+            <li><strong>English:</strong> Professional Proficiency</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-up">
+      <p class="font-mono text-xs uppercase tracking-widest text-brand-400 font-semibold">Contact</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Let's Collaborate</h2>
+      <p class="text-slate-300 mt-4 max-w-xl mx-auto text-base leading-relaxed">
+        I am open to research collaborations, internships, and full-time opportunities in AI/Machine Learning, Data Science, Quantitative Economics, and Public Policy Impact Evaluation.
+      </p>
+
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="mailto:houeha@aims.ac.za" class="px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm transition inline-flex items-center gap-2 shadow-lg shadow-brand-600/30">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          houeha@aims.ac.za
+        </a>
+        <a href="mailto:precieuxhoueha@gmail.com" class="px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition">
+          precieuxhoueha@gmail.com
+        </a>
+      </div>
+
+      <div class="mt-8 flex justify-center gap-6 text-sm text-slate-400">
+        <a href="https://www.linkedin.com/in/fan%C3%A8s-houeha-a4201b310" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <span>•</span>
+        <a href="https://github.com/Fanelp58" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">GitHub</a>
+        <span>•</span>
+        <span>Muizenberg, Cape Town / Benin</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 bg-slate-950 text-slate-500 text-center text-xs border-t border-slate-800/80">
+    <p>&copy; <span id="year"></span> Létondé Précieux Fanès HOUEHA. All rights reserved.</p>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Theme toggle with localStorage
+    const html = document.documentElement;
+    const themeToggle = document.getElementById('theme-toggle');
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      html.classList.add('dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      localStorage.theme = html.classList.contains('dark') ? 'dark' : 'light';
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Project filtering
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-white', 'dark:bg-slate-900', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+          b.classList.add('text-slate-600', 'dark:text-slate-300');
+        });
+        btn.classList.add('bg-white', 'dark:bg-slate-900', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+        btn.classList.remove('text-slate-600', 'dark:text-slate-300');
+
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Subtle scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
